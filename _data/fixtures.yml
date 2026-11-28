@@ -7,7 +7,7 @@
 # Category comes from a [Tag] or #tag in the event title (Game, Training,
 # Social, Club), falling back to keyword detection. See the script header.
 
-generated: '2026-11-27T18:36:44Z'
+generated: '2026-11-28T17:53:00Z'
 source: Google Calendar
 categories:
 - key: game
@@ -769,8 +769,8 @@ fixtures:
   away_team: Cardiff Raptors 2
   home_slug: newport
   away_slug: cardiff-raptors
-  home_score: null
-  away_score: null
+  home_score: 9
+  away_score: 22
   id: e37
 - title: Newport 2 V RCT Comets 1
   date: 2026-11-29
@@ -2339,8 +2339,8 @@ months:
     away_team: Cardiff Raptors 2
     home_slug: newport
     away_slug: cardiff-raptors
-    home_score: null
-    away_score: null
+    home_score: 9
+    away_score: 22
   - id: e38
     title: Newport 2 V RCT Comets 1
     category: game
