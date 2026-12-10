@@ -7,7 +7,7 @@
 # Category comes from a [Tag] or #tag in the event title (Game, Training,
 # Social, Club), falling back to keyword detection. See the script header.
 
-generated: '2026-12-05T18:33:04Z'
+generated: '2026-12-10T05:09:07Z'
 source: Google Calendar
 categories:
 - key: game
@@ -1274,6 +1274,26 @@ fixtures:
   home_score: null
   away_score: null
   id: e62
+- title: Korf Committee meeting before training
+  date: 2027-02-18
+  date_iso: '2027-02-18'
+  start_time: '18:45'
+  end_time: '20:00'
+  location: ''
+  description: ''
+  all_day: false
+  category: club
+  side: null
+  beginner: false
+  trophy: false
+  league: null
+  home_team: null
+  away_team: null
+  home_slug: null
+  away_slug: null
+  home_score: null
+  away_score: null
+  id: e63
 - title: Cardiff City 2 V Newport 2
   date: 2027-02-21
   date_iso: '2027-02-21'
@@ -1294,7 +1314,7 @@ fixtures:
   away_slug: newport
   home_score: null
   away_score: null
-  id: e63
+  id: e64
 - title: Bristol Thunder 2 V Newport Centurions
   date: 2027-02-27
   date_iso: '2027-02-27'
@@ -1314,7 +1334,7 @@ fixtures:
   away_slug: newport
   home_score: null
   away_score: null
-  id: e64
+  id: e65
 - title: Newport 3 V Raptors 5
   date: 2027-02-27
   date_iso: '2027-02-27'
@@ -1334,7 +1354,7 @@ fixtures:
   away_slug: raptors
   home_score: null
   away_score: null
-  id: e65
+  id: e66
 - title: Cardiff Uni 2 V Newport 3
   date: 2027-03-06
   date_iso: '2027-03-06'
@@ -1355,7 +1375,7 @@ fixtures:
   away_slug: newport
   home_score: null
   away_score: null
-  id: e66
+  id: e67
 - title: Cardiff Uni 1 V Newport 2
   date: 2027-03-06
   date_iso: '2027-03-06'
@@ -1376,7 +1396,7 @@ fixtures:
   away_slug: newport
   home_score: null
   away_score: null
-  id: e67
+  id: e68
 - title: Newport Centurions V Bristol City 1
   date: 2027-03-06
   date_iso: '2027-03-06'
@@ -1396,7 +1416,7 @@ fixtures:
   away_slug: bristol-city
   home_score: null
   away_score: null
-  id: e68
+  id: e69
 - title: Newport 3 V Swansea Roar 2
   date: 2027-03-06
   date_iso: '2027-03-06'
@@ -1417,7 +1437,7 @@ fixtures:
   away_slug: swansea-roar
   home_score: null
   away_score: null
-  id: e69
+  id: e70
 - title: Swansea Roar 1 V Newport 2
   date: 2027-03-13
   date_iso: '2027-03-13'
@@ -1437,7 +1457,7 @@ fixtures:
   away_slug: newport
   home_score: null
   away_score: null
-  id: e70
+  id: e71
 - title: Newport Centurions V Exeter City 2
   date: 2027-03-13
   date_iso: '2027-03-13'
@@ -1457,7 +1477,7 @@ fixtures:
   away_slug: exeter-city
   home_score: null
   away_score: null
-  id: e71
+  id: e72
 - title: Newport Centurions V Bristol Thunder 3
   date: 2027-03-20
   date_iso: '2027-03-20'
@@ -1477,7 +1497,7 @@ fixtures:
   away_slug: bristol-thunder
   home_score: null
   away_score: null
-  id: e72
+  id: e73
 - title: Newport Centurions V University of Exeter 1
   date: 2027-04-11
   date_iso: '2027-04-11'
@@ -1497,7 +1517,7 @@ fixtures:
   away_slug: university-of-exeter
   home_score: null
   away_score: null
-  id: e73
+  id: e74
 - title: Newport 3 V RCT Comets 2
   date: 2027-04-18
   date_iso: '2027-04-18'
@@ -1518,7 +1538,7 @@ fixtures:
   away_slug: rct-comets
   home_score: null
   away_score: null
-  id: e74
+  id: e75
 - title: Raptors 3 V Newport 2
   date: 2027-04-25
   date_iso: '2027-04-25'
@@ -1539,7 +1559,7 @@ fixtures:
   away_slug: newport
   home_score: null
   away_score: null
-  id: e75
+  id: e76
 - title: Welsh Cup 2027!!
   date: 2027-05-22
   date_iso: '2027-05-22'
@@ -1559,7 +1579,7 @@ fixtures:
   away_slug: null
   home_score: null
   away_score: null
-  id: e76
+  id: e77
 months:
 - key: '2026-08'
   label: August 2026
@@ -2898,6 +2918,27 @@ months:
     home_score: null
     away_score: null
   - id: e63
+    title: Korf Committee meeting before training
+    category: club
+    beginner: false
+    trophy: false
+    league: null
+    side: null
+    date_iso: '2027-02-18'
+    day: 18
+    weekday: Thu
+    month_abbr: Feb
+    time: '18:45'
+    end_time: '20:00'
+    all_day: false
+    location: ''
+    home_team: null
+    away_team: null
+    home_slug: null
+    away_slug: null
+    home_score: null
+    away_score: null
+  - id: e64
     title: Cardiff City 2 V Newport 2
     category: game
     beginner: false
@@ -2919,7 +2960,7 @@ months:
     away_slug: newport
     home_score: null
     away_score: null
-  - id: e64
+  - id: e65
     title: Bristol Thunder 2 V Newport Centurions
     category: game
     beginner: false
@@ -2940,7 +2981,7 @@ months:
     away_slug: newport
     home_score: null
     away_score: null
-  - id: e65
+  - id: e66
     title: Newport 3 V Raptors 5
     category: game
     beginner: false
@@ -2964,7 +3005,7 @@ months:
 - key: '2027-03'
   label: March 2027
   events:
-  - id: e66
+  - id: e67
     title: Cardiff Uni 2 V Newport 3
     category: game
     beginner: false
@@ -2986,7 +3027,7 @@ months:
     away_slug: newport
     home_score: null
     away_score: null
-  - id: e67
+  - id: e68
     title: Cardiff Uni 1 V Newport 2
     category: game
     beginner: false
@@ -3008,7 +3049,7 @@ months:
     away_slug: newport
     home_score: null
     away_score: null
-  - id: e68
+  - id: e69
     title: Newport Centurions V Bristol City 1
     category: game
     beginner: false
@@ -3029,7 +3070,7 @@ months:
     away_slug: bristol-city
     home_score: null
     away_score: null
-  - id: e69
+  - id: e70
     title: Newport 3 V Swansea Roar 2
     category: game
     beginner: false
@@ -3051,7 +3092,7 @@ months:
     away_slug: swansea-roar
     home_score: null
     away_score: null
-  - id: e70
+  - id: e71
     title: Swansea Roar 1 V Newport 2
     category: game
     beginner: false
@@ -3072,7 +3113,7 @@ months:
     away_slug: newport
     home_score: null
     away_score: null
-  - id: e71
+  - id: e72
     title: Newport Centurions V Exeter City 2
     category: game
     beginner: false
@@ -3093,7 +3134,7 @@ months:
     away_slug: exeter-city
     home_score: null
     away_score: null
-  - id: e72
+  - id: e73
     title: Newport Centurions V Bristol Thunder 3
     category: game
     beginner: false
@@ -3117,7 +3158,7 @@ months:
 - key: '2027-04'
   label: April 2027
   events:
-  - id: e73
+  - id: e74
     title: Newport Centurions V University of Exeter 1
     category: game
     beginner: false
@@ -3138,7 +3179,7 @@ months:
     away_slug: university-of-exeter
     home_score: null
     away_score: null
-  - id: e74
+  - id: e75
     title: Newport 3 V RCT Comets 2
     category: game
     beginner: false
@@ -3160,7 +3201,7 @@ months:
     away_slug: rct-comets
     home_score: null
     away_score: null
-  - id: e75
+  - id: e76
     title: Raptors 3 V Newport 2
     category: game
     beginner: false
@@ -3185,7 +3226,7 @@ months:
 - key: '2027-05'
   label: May 2027
   events:
-  - id: e76
+  - id: e77
     title: Welsh Cup 2027!!
     category: game
     beginner: false
